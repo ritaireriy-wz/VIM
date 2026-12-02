@@ -303,7 +303,7 @@ VIM handles rent, money and personal data in Kenya. Before any real money or rea
 
 <div align="center">
 
-Built by **Rita Nyakio Ireri** · [LinkedIn](https://www.linkedin.com/in/rita-irerii/) · [Portfolio](https://www.figma.com/proto/lA3Fco88BZ7Vey0hio4aUF/VIM-RMS?node-id=2-3&t=uFEndYxmfAF4wVL1-1)
+Built by **Rita Nyakio Ireri** · [LinkedIn](https://www.linkedin.com/in/YOUR_PROFILE) · [Portfolio](https://YOUR_SITE)
 
 <sub>Feedback welcome: open an issue with the screen, endpoint or rule you have in mind. Add a `LICENSE` file before publishing (MIT is common for portfolio projects).</sub>
 
