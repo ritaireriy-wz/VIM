@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/banner.png" alt="VIM: Rent, simplified." width="100%">
+<img src="docs/banner.png" alt="VIM: Rent, simplified." width="100%">
 
 <br>
 
@@ -43,10 +43,10 @@ Mobile-first (390 px), designed in Figma and implemented from the design tokens.
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="docs/images/onboarding.png" alt="Onboarding" width="100%"><br><sub><b>Onboarding</b><br>Choose how you use VIM</sub></td>
-    <td align="center" width="25%"><img src="docs/images/signup-tenant.png" alt="Tenant sign-up" width="100%"><br><sub><b>Tenant sign-up</b><br>Kenyan phone numbers accepted in any common format</sub></td>
-    <td align="center" width="25%"><img src="docs/images/signup-validation.png" alt="Validation" width="100%"><br><sub><b>Inline validation</b><br>Plain-language errors, nothing silent</sub></td>
-    <td align="center" width="25%"><img src="docs/images/signup-landlord.png" alt="Landlord sign-up" width="100%"><br><sub><b>Landlord sign-up</b><br>Same form, different account type</sub></td>
+    <td align="center" width="25%"><img src="docs/onboarding.png" alt="Onboarding" width="100%"><br><sub><b>Onboarding</b><br>Choose how you use VIM</sub></td>
+    <td align="center" width="25%"><img src="docs/signup-tenant.png" alt="Tenant sign-up" width="100%"><br><sub><b>Tenant sign-up</b><br>Kenyan phone numbers accepted in any common format</sub></td>
+    <td align="center" width="25%"><img src="docs/signup-validation.png" alt="Validation" width="100%"><br><sub><b>Inline validation</b><br>Plain-language errors, nothing silent</sub></td>
+    <td align="center" width="25%"><img src="docs/signup-landlord.png" alt="Landlord sign-up" width="100%"><br><sub><b>Landlord sign-up</b><br>Same form, different account type</sub></td>
   </tr>
 </table>
 
@@ -56,18 +56,18 @@ Mobile-first (390 px), designed in Figma and implemented from the design tokens.
 
 Every colour, type size, radius and icon comes from a small set of tokens defined once in Tailwind v4 (`@theme`), so the UI cannot drift from the design.
 
-<img src="docs/images/design-foundations.png" alt="Colour, type and shape foundations" width="100%">
+<img src="docs/design-foundations.png" alt="Colour, type and shape foundations" width="100%">
 
 <details>
 <summary><b>Components and states</b></summary>
 <br>
-<img src="docs/images/design-components.png" alt="Buttons, inputs and other components in every state" width="100%">
+<img src="docs/design-components.png" alt="Buttons, inputs and other components in every state" width="100%">
 </details>
 
 <details>
 <summary><b>Icon set</b></summary>
 <br>
-<img src="docs/images/design-icons.png" alt="The Lucide icons used across VIM" width="100%">
+<img src="docs/design-icons.png" alt="The Lucide icons used across VIM" width="100%">
 </details>
 
 Typography is Outfit ExtraBold for display and Geist for body text, both self-hosted through Fontsource.
